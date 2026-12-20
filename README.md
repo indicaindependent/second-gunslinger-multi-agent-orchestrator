@@ -2,7 +2,7 @@
 
 ### A human-facing Multi-Agent Orchestrator · twenty-four chambers for dealing with humans, and seven of them fail closed
 
-<img src="assets/avatar-second-gunslinger.png" alt="The Second Gunslinger: a composed figure in a dark high-collared coat, eyes measuring the viewer, rendered flat against a solid dark background" width="240" align="right" />
+<img src="assets/avatar-second-gunslinger.png" alt="The Second Gunslinger: ka-tet seat portrait in the set's flat illustrated style" width="240" align="right" />
 
 A member repository of the **[ka-tet](https://github.com/indicaindependent/ka-tet)**.
 
